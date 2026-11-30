@@ -98,7 +98,7 @@ export default function LeadForm({ prefillService = '', compact = false }) {
       if (fields.phone.trim()) payload.phone = fields.phone.trim();
       if (fields.service) payload.message = `[Interested in: ${fields.service}]\n\n${fields.message.trim()}`;
 
-      const res = await fetch('https://studio.b2botix.ai/api/leads', {
+      const res = await fetch('https://studio.forgegrowth.agency/api/leads', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify(payload),
